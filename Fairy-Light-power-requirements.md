@@ -1,2 +1,4 @@
 # Problems
 Because I bought the fairy lights on Amazon and they came with their own controllers, there aren't any datasheets available for the specific string LEDs. Without any additional circuitry, the fairy lights are visibly dimmer when powered by the Particle boards than when powered by the stock controller. Because the string LED controller continuously reverses the polarity of the LEDs in order to get them all to light, I can't use any old multimeter to check the amperage of the LEDs. Without a fancy oscilloscope, I've decided to take a [datasheet for some other string LEDs](https://cdn.sparkfun.com/datasheets/Components/LED/LEDstringlights.pdf) and just assume mine are functioning the same.
+
+The next step is to see what kind of amperage my LEDs are pulling at the moment when connected directly to the analog pins on the Particle board. If it's less than 16 mA, I may have to buy some additional components to boost the amperage.
