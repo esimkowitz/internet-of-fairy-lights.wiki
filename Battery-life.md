@@ -6,3 +6,7 @@ For now, the only time the Xenon actually needs a cloud connection is when I nee
 
 # 2/27/19
 Maybe make an op-amp circuit for the blink? https://www.electronics-tutorials.ws/opamp/op-amp-multivibrator.html
+
+# 3/28/19
+
+https://www.electronics-tutorials.ws/waveforms/generators.html
